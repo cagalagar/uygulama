@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Program 8 - background Image</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <!-- Bu site sadece deneme kodlama için yapılmış olup, gerçekliği yansıtmaz. -->
+    <style>
+
+        *{
+            box-sizing: border-box;
+        }
+
+        body{
+            margin: 0;
+
+        }
+
+        .main-header{
+            background-color: #FC997C;
+            padding: 10px 16px;
+            
+        }
+
+        .main-nav{
+            display: inline-block;
+            width: calc(100% - 230px);
+            text-align: right;
+
+        }
+
+        .main-nav__items{
+            list-style: none;
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .main-nav__item{
+            display: inline-block;
+            margin: 0px 10px;
+        }
+
+        .main-nav__item a{
+            color: white;
+            text-decoration: none;
+        }
+
+        .main-header__logo{
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            font-style: italic;
+        }
+
+        .main-nav__item a:hover{
+            color: grey;
+        }
+        .main-nav__item a:active{
+            color: black;
+        }
+        .main-nav__item a::before{
+            content: '\2022';
+            padding: 0px 5px;
+        }
+        .main-nav__item--login a{
+            color: white;
+        }
+
+        .main-nav__item--login a{
+            border: 3px solid white;
+            border-radius: 8px;
+            padding: 5px 15px;
+            background-color: #2E4C6D;
+        }
+        .main-nav__item--login a::before{
+            content: none;
+        }
+        .main-nav__item--login a:hover{
+            background-color: white;
+            color: #2E4C6D;
+            border: 3px solid #2E4C6D;
+        }
+
+        #showcase{
+            background: url('173d.avif');  
+            height: 500px;
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+            color: red;
+        }
+
+        #how-it-works{
+            padding: 10px;
+            text-align: center;
+            width: 100%;
+        }
+
+        #how-it-works h2{
+            color: #3e4555;
+            font-size: 30px;
+            font-weight: 600;
+        }
+
+        .row{
+            margin-bottom: 40px;
+        }
+
+        .col-3{
+            display: inline-block;
+            width: 30%;
+            padding: 16px;
+            margin: 8px;
+        }
+
+        .col-2{
+            display: inline-block;
+            width: calc(50% - 2px);
+            height: 300px;
+            background-color: #CBDCEB;
+        }
+
+        .icon-box h3{
+            color: #3e4555;
+            font-size: 26px;
+        }
+
+        .icon-box i{
+            color: #FC997C;
+        }
+
+        .features_left{
+            background: url("NATO5.avif");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .features_right{
+            vertical-align: top;
+            padding: 20px;
+        }
+        .features_right h3{
+            font-size: 30px;
+        }
+
+        #features a{
+            background-color: #FC997C;
+            color: #fff;
+            padding: 7px 15px;
+            text-decoration: none;
+            font-size: 14px;
+            text-align: center;
+            border: 1px solid #FC997C;
+            border-radius: 3px;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        #features a:hover{
+            border: 1px solid #FC997C;
+            color: #FC997C;
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Başlık -->
+     <header class="main-header">
+        <a href="#" class="main-header__logo">Tactics&Operation Centre</a>
+        <nav class="main-nav">
+            <ul class="main-nav__items">
+                <li class="main-nav__item">
+                    <a href="#">Home</a>
+                </li>
+                <li class="main-nav__item">
+                    <a href="#">Rules</a>
+                </li>
+                <li class="main-nav__item main-nav__item--login">
+                    <a href="#">Login</a>
+                </li>
+            </ul>        
+        </nav>
+
+     </header>
+
+     <!-- Main/Gövde -->
+     <main>
+        <section id="showcase">
+            <h1>Welcome to the Tactics&Operation Centre main site</h1>
+        </section>
+
+        <section id="how-it-works">
+
+            <div class="row">
+                <h2>How it works?</h2>
+                <a>We will show you step by step how to attend deployments & formal events now!</a>
+            </div>
+
+            <div class="row">
+                <div class="icon-box col-3"> 
+                    <i class="fa-solid fa-right-to-bracket fa-3x"></i>
+                    <h3>Register JFOC</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi qui voluptates saepe, tempore temporibus architecto!</p>
+                </div>
+                <div class="icon-box col-3">
+                    <i class="fa-brands fa-buffer fa-3x"></i>
+                    <h3>Attend a Briefing</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate beatae deleniti ad assumenda mollitia perferendis.</p>
+                </div>
+                <div class="icon-box col-3">
+                    <i class="fa-solid fa-face-smile fa-3x"></i>
+                    <h3>Enjoy Events</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum ipsa voluptate quod omnis in assumenda.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="features">
+            <div class="row">
+                <div class="features_left col-2"></div><div class="features_right col-2">
+                    <h3>NATO-NON Article 5 Is available now!</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt architecto vero eius amet tempora error voluptatibus incidunt odio vel impedit at libero quaerat alias expedita, molestias, esse numquam aliquam est voluptatem, recusandae nisi eveniet! Cum sequi repudiandae fugiat ex! Voluptatum!</p>
+                    <a href="">Visit the SITE</a>
+                </div>
+            </div>
+        </section>
+
+     </main>
+</body>
+</html>
